@@ -1,0 +1,11 @@
+<form action="/create" method="post">
+Name: <input name="name"><br>
+Role:
+<select name="role">
+<option>programmer</option>
+<option>manager</option>
+<option>tester</option>
+</select><br>
+<button>Create</button>
+</form>
+

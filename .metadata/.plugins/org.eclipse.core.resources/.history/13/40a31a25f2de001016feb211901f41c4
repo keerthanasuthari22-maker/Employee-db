@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Menu</title>
+</head>
+<body>
+
+<h2>Menu</h2>
+
+<a href="/create">Create Employee</a><br><br>
+<a href="/display">Display Employees</a><br><br>
+<a href="/raise">Raise Salary</a><br><br>
+<a href="/exit">Exit</a>
+
+</body>
+</html>
